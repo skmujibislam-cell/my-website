@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI Tools BD: a small hand-picked collection of AI tools, made in Saidpur, Bangladesh.">
+<meta name="theme-color" content="#07070f">
+<title>AI Tools BD | Find Your Perfect AI Tool</title>
+<style>
+:root{--bg:#07070f;--card:#12121f;--line:#272744;--txt:#f5f5fc;--mut:#a0a0bd;--grad:linear-gradient(90deg,#7c3aed,#ec4899)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding-bottom:100px;overflow-x:hidden;line-height:1.5}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(620px 420px at 8% -5%,rgba(124,58,237,.38),transparent),radial-gradient(520px 420px at 100% 12%,rgba(236,72,153,.26),transparent)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid #f9a8d4;outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:40;background:rgba(7,7,15,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px}
+.logo i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--grad);font-size:17px;box-shadow:0 6px 18px rgba(236,72,153,.4)}
+.hbtn{background:var(--grad);border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px}
+.hero{text-align:center;padding:38px 0 8px}
+h1{margin:0;font-size:clamp(34px,8vw,58px);line-height:1.1;font-weight:900;background:linear-gradient(90deg,#a78bfa,#f472b6,#fbbf24);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:rise .8s ease both}
+.hero p{color:var(--mut);margin:14px auto 0;max-width:460px}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stats span{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:#d6d6ee}
+.stats b{color:#fff}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.spot{display:flex;gap:16px;align-items:center;width:100%;text-align:left;margin:26px 0 8px;padding:20px;border-radius:24px;border:1px solid #5b34b8;background:linear-gradient(135deg,#1e1b4b,#4c1d95 70%,#6d28d9);box-shadow:0 14px 40px rgba(124,58,237,.35);position:relative;overflow:hidden}
+.spot::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(236,72,153,.28);filter:blur(30px)}
+.spot .av{flex:none;width:64px;height:64px;border-radius:18px;background:#fff;color:#111;font-size:28px;font-weight:900;display:grid;place-items:center}
+.spot h2{margin:0;font-size:21px}
+.spot p{margin:4px 0 10px;color:#e4defa;font-size:14px}
+.tag{display:inline-block;background:#facc15;color:#1a1500;border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800}
+.search{position:relative;margin:18px 0 14px}
+.search input{width:100%;padding:16px 20px 16px 48px;border-radius:999px;border:1px solid var(--line);background:#14142400;background-color:#141424;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.search input::placeholder{color:#7d7d9c}
+.search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:#9a9ab8;fill:none;stroke-width:2}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#1a1a2c;border-radius:999px;padding:9px 18px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--grad);border-color:transparent;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:6px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;padding:16px;min-height:200px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,#1b1b2e,#12121f);cursor:pointer;transition:transform .15s,border-color .15s}
+.card:hover{border-color:#6d4bd8;transform:translateY(-3px)}
+.card:active{transform:scale(.97)}
+.card .av{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-weight:900;font-size:21px;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.card h3{margin:8px 0 0;font-size:17px}
+.card .cat{font-size:12px;color:#c4b5fd}
+.card p{margin:0;font-size:13px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:8px}
+.free{font-size:11px;font-weight:800;background:#22c55e;color:#04210f;border-radius:8px;padding:3px 9px}
+.heart{border:0;background:none;font-size:22px;line-height:1;color:#6b6b88;padding:4px}
+.heart[aria-pressed=true]{color:#f43f5e}
+.empty{display:none;text-align:center;color:var(--mut);padding:36px 12px}
+.empty b{display:block;color:#fff;margin-bottom:4px}
+footer{text-align:center;color:#74749a;font-size:13px;padding:34px 16px 10px}
+nav.bot{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(14,14,24,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}
+nav.bot button{background:none;border:0;color:#8a8aa8;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;min-width:56px;padding:4px}
+nav.bot button span{font-size:21px;line-height:1}
+nav.bot button.on{color:#fff}
+nav.bot .plus{width:54px;height:54px;border-radius:50%;background:var(--grad);color:#fff;font-size:28px;display:grid;place-items:center;margin-top:-26px;box-shadow:0 8px 22px rgba(236,72,153,.55)}
+.sheet{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.panel{width:100%;max-width:520px;max-height:90vh;overflow-y:auto;background:#17172a;border:1px solid var(--line);border-radius:26px 26px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));animation:up .25s ease}
+@media(min-width:640px){.sheet{align-items:center}.panel{border-radius:26px}}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.panel h2{margin:0 0 4px}
+.panel .row{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.panel .row .av{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;font-size:24px;font-weight:900;color:#fff}
+.panel p{color:#d3d3ea}
+.note{font-size:13px;color:var(--mut)}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;border:0;border-radius:999px;padding:14px;font-weight:800;font-size:16px;margin-top:10px;color:#fff;background:var(--grad)}
+.btn.alt{background:#2a2a42;font-weight:600}
+label{display:block;font-size:13px;color:var(--mut);margin-top:12px}
+.panel input,.panel select,.panel textarea{width:100%;margin-top:5px;padding:13px 14px;border-radius:14px;border:1px solid var(--line);background:#0e0e1a;font-size:16px}
+.toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%);z-index:80;background:#fff;color:#111;font-weight:700;border-radius:999px;padding:11px 20px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;text-align:center}
+.toast.show{opacity:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="logo"><i>✦</i>AI Tools BD</div>
+  <button class="hbtn" type="button" id="hAdd">+ Add tool</button>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Find Your Perfect<br>AI Tool</h1>
+    <p>A small hand-picked collection, made in Saidpur, Bangladesh. New tools are added as we learn.</p>
+    <div class="stats"><span><b id="count">0</b> tools</span><span><b id="savedCount">0</b> saved</span><span>Made in Saidpur</span></div>
+  </section>
+
+  <button class="spot" type="button" id="spot" aria-label="Open Alsona details">
+    <div class="av">A</div>
+    <div><h2>Alsona</h2><p>AI agents that find buyers and book sales calls.</p><span class="tag">★ Featured</span></div>
+  </button>
+
+  <div class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search AI tools..." aria-label="Search AI tools" autocomplete="off">
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty"><b>No tool found</b>Try another word, or add the tool yourself with the + button.</div>
+</main>
+
+<footer>© <span id="yr"></span> AI Tools BD · Please check each official website before paying.</footer>
+
+<nav class="bot" aria-label="Main">
+  <button type="button" id="nHome" class="on"><span>⌂</span>Home</button>
+  <button type="button" id="nSearch"><span>⌕</span>Search</button>
+  <button type="button" class="plus" id="nAdd" aria-label="Add a tool">+</button>
+  <button type="button" id="nSaved"><span>♥</span>Saved</button>
+  <button type="button" id="nAbout"><span>ⓘ</span>About</button>
+</nav>
+
+<div class="sheet" id="sheet" aria-hidden="true"><div class="panel" id="panel" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+var CONTACT_EMAIL = "architect@super.com"; // change to your own email
+
+var CATS = [["all","All"],["writing","Writing"],["image","Images"],["video","Videos"],["audio","Audio"],["saved","♥ Saved"]];
+var TOOLS = [
+ {n:"ChatGPT",c:"writing",d:"AI assistant for writing, coding and research. Made by OpenAI.",u:"https://chatgpt.com",g:["#10a37f","#06b6d4"]},
+ {n:"Gemini",c:"writing",d:"Google's AI assistant for questions, writing and ideas.",u:"https://gemini.google.com",g:["#4285f4","#a142f4"]},
+ {n:"Claude",c:"writing",d:"AI assistant by Anthropic for writing, analysis and coding.",u:"https://claude.ai",g:["#f59e0b","#ef4444"]},
+ {n:"Canva AI",c:"image",d:"Design posters, logos and social posts in minutes.",u:"https://www.canva.com",g:["#8b3dff","#ec4899"]},
+ {n:"Leonardo AI",c:"image",d:"Create images and artwork from a text description.",u:"https://leonardo.ai",g:["#0ea5e9","#6366f1"]},
+ {n:"Pika",c:"video",d:"Create short videos from text or images, no editing skill needed.",u:"https://pika.art",g:["#7c3aed","#db2777"]},
+ {n:"Suno",c:"audio",d:"Write one line of text and get a full song.",u:"https://suno.com",g:["#ff3b30","#ff9500"]},
+ {n:"ElevenLabs",c:"audio",d:"Turn text into natural-sounding voices.",u:"https://elevenlabs.io",g:["#14b8a6","#3b82f6"]}
+];
+var SPOT = {n:"Alsona",c:"sales",d:"AI agents that find buyers and book sales calls.",u:"https://alsona.ai",g:["#ffffff","#e5e5e5"],dark:true};
+
+var st = {
+  get:function(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},
+  set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+var custom = st.get("atb_custom",[]);
+var favs = st.get("atb_favs",[]);
+var cat = "all", $ = function(id){return document.getElementById(id)};
+
+function h(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function catLabel(id){for(var i=0;i<CATS.length;i++)if(CATS[i][0]===id)return CATS[i][1];return id==="sales"?"Sales":"Other"}
+function grad(t){return "linear-gradient(135deg,"+t.g[0]+","+t.g[1]+")"}
+function hue(s){var x=0;for(var i=0;i<s.length;i++)x=(x*31+s.charCodeAt(i))%360;return x}
+function safeUrl(v){
+  v=(v||"").trim(); if(!v) return "";
+  if(!/^https?:\/\//i.test(v)) v="https://"+v;
+  try{var u=new URL(v); return (u.protocol==="http:"||u.protocol==="https:")&&u.hostname.indexOf(".")>0?u.href:""}catch(e){return ""}
+}
+function allTools(){return TOOLS.concat(custom)}
+function isFav(n){return favs.indexOf(n)>-1}
+function toast(m){var t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove("show")},2200)}
+
+function toggleFav(n){
+  favs = isFav(n) ? favs.filter(function(x){return x!==n}) : favs.concat(n);
+  st.set("atb_favs",favs); render();
+}
+
+function render(){
+  var q=$("q").value.trim().toLowerCase(), grid=$("grid"), list=allTools(), shown=0;
+  grid.textContent="";
+  list.forEach(function(t){
+    var ok = cat==="all" || (cat==="saved"?isFav(t.n):t.c===cat);
+    if(ok && q && (t.n+" "+t.d+" "+catLabel(t.c)).toLowerCase().indexOf(q)<0) ok=false;
+    if(!ok) return; shown++;
+    var el=h("div","card"); el.tabIndex=0; el.setAttribute("role","button"); el.setAttribute("aria-label","Open "+t.n);
+    var av=h("div","av",t.n.charAt(0).toUpperCase()); av.style.background=grad(t);
+    var foot=h("div","foot"); foot.appendChild(h("span","free","Free to try"));
+    var hb=h("button","heart","♥"); hb.type="button"; hb.setAttribute("aria-pressed",isFav(t.n)); hb.setAttribute("aria-label","Save "+t.n);
+    hb.onclick=function(e){e.stopPropagation();toggleFav(t.n)}; foot.appendChild(hb);
+    el.append(av,h("h3",null,t.n),h("div","cat",catLabel(t.c)),h("p",null,t.d),foot);
+    el.onclick=function(){openTool(t)};
+    el.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();openTool(t)}};
+    grid.appendChild(el);
+  });
+  $("empty").style.display=shown?"none":"block";
+  $("count").textContent=list.length; $("savedCount").textContent=favs.length;
+}
+
+function buildChips(){
+  var box=$("chips"); box.textContent="";
+  CATS.forEach(function(c){
+    var b=h("button","chip",c[1]); b.type="button"; b.setAttribute("aria-pressed",cat===c[0]);
+    b.onclick=function(){setCat(c[0])}; box.appendChild(b);
+  });
+}
+function setCat(c){cat=c;buildChips();render();nav(c==="saved"?"nSaved":"nHome")}
+function nav(id){document.querySelectorAll("nav.bot button:not(.plus)").forEach(function(b){b.classList.toggle("on",b.id===id)})}
+
+/* sheets */
+var pushed=false;
+function openSheet(nodes){
+  var p=$("panel"); p.textContent=""; nodes.forEach(function(n){p.appendChild(n)});
+  $("sheet").classList.add("open"); $("sheet").setAttribute("aria-hidden","false"); document.body.style.overflow="hidden";
+  if(!pushed){try{history.pushState({s:1},"");pushed=true}catch(e){}}
+  p.scrollTop=0;
+}
+function hideSheet(){$("sheet").classList.remove("open");$("sheet").setAttribute("aria-hidden","true");document.body.style.overflow=""}
+function closeSheet(){ if(pushed){pushed=false;try{history.back();return}catch(e){}} hideSheet() }
+window.addEventListener("popstate",function(){pushed=false;hideSheet()});
+$("sheet").addEventListener("click",function(e){if(e.target===this)closeSheet()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeSheet()});
+function closeBtn(){var b=h("button","btn alt","Close");b.type="button";b.onclick=closeSheet;return b}
+
+function openTool(t){
+  var row=h("div","row"), av=h("div","av",t.n.charAt(0).toUpperCase()); av.style.background=grad(t); if(t.dark)av.style.color="#111";
+  var tx=h("div"); tx.append(h("h2",null,t.n),h("div","note",catLabel(t.c)+" · Free to try")); row.append(av,tx);
+  var go=h("a","btn","Use this tool"); go.href=t.u; go.target="_blank"; go.rel="noopener noreferrer";
+  var nodes=[row,h("p",null,t.d),h("p","note","This is our small collection. Please check the official website before paying.")];
+  if(!t.dark){var sv=h("button","btn alt",isFav(t.n)?"♥ Saved":"♡ Save this tool");sv.type="button";sv.onclick=function(){toggleFav(t.n);sv.textContent=isFav(t.n)?"♥ Saved":"♡ Save this tool"};nodes.push(go,sv)}else nodes.push(go);
+  nodes.push(closeBtn()); openSheet(nodes);
+}
+
+function field(label,el){var l=h("label",null,label);l.appendChild(el);return l}
+function openAdd(){
+  var name=h("input"),desc=h("input"),url=h("input"),sel=h("select");
+  name.placeholder="Tool name"; name.maxLength=40; desc.placeholder="What does it do?"; desc.maxLength=140; url.placeholder="website.com"; url.type="url"; url.inputMode="url";
+  CATS.slice(1,5).forEach(function(c){var o=h("option",null,c[1]);o.value=c[0];sel.appendChild(o)});
+  var ok=h("button","btn","Add tool"); ok.type="button";
+  ok.onclick=function(){
+    var n=name.value.trim(), d=desc.value.trim(), u=safeUrl(url.value);
+    if(!n){toast("Write the tool name first");name.focus();return}
+    if(!u){toast("Enter a valid website, like example.com");url.focus();return}
+    if(allTools().some(function(t){return t.n.toLowerCase()===n.toLowerCase()})){toast(n+" is already in the list");return}
+    var x=hue(n); custom.push({n:n,c:sel.value,d:d||"Added by you.",u:u,g:["hsl("+x+",70%,50%)","hsl("+((x+50)%360)+",75%,55%)"]});
+    st.set("atb_custom",custom); closeSheet(); setCat("all"); toast(n+" added");
+  };
+  openSheet([h("h2",null,"Add a tool"),h("p","note","Tools you add are saved on this device only. Other visitors will not see them."),field("Name",name),field("What does it do?",desc),field("Website",url),field("Category",sel),ok,closeBtn()]);
+}
+
+function openAbout(){
+  var mail=h("a","btn","Contact us"); mail.href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("AI Tools BD");
+  openSheet([h("h2",null,"About us"),h("p",null,"We are from Saidpur, Bangladesh. We made this site to keep useful AI tools in one place. It is new, and we add tools slowly while we learn."),mail,closeBtn()]);
+}
+
+/* wiring */
+$("q").addEventListener("input",render);
+$("spot").onclick=function(){openTool(SPOT)};
+$("hAdd").onclick=openAdd; $("nAdd").onclick=openAdd; $("nAbout").onclick=openAbout;
+$("nHome").onclick=function(){$("q").value="";setCat("all");window.scrollTo({top:0})};
+$("nSaved").onclick=function(){setCat("saved");$("grid").scrollIntoView({block:"start"})};
+$("nSearch").onclick=function(){window.scrollTo({top:0});setTimeout(function(){$("q").focus()},250)};
+$("yr").textContent=new Date().getFullYear();
+buildChips(); render();
+</script>
+</body>
+</html>
